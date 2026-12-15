@@ -36,7 +36,7 @@ const outbreakWarnings: Partial<
   Record<keyof typeof OutbreakNames, { title: string; content: ReactNode }>
 > = {
   EbolaBVD: {
-    title: "Ebola BVD data is no longer updated",
+    title: "Important data update",
     content: (
       <>
         Due to operational resources, curation of the Ebola BVD linelist ended
