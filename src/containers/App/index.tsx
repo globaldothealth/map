@@ -6,6 +6,7 @@ import { Routes, Route, useLocation } from 'react-router-dom';
 import ErrorAlert from 'src/components/ErrorAlert';
 import ErrorFallback from 'src/components/ErrorFallback';
 import Loader from 'src/components/Loader';
+import OutbreakWarning from 'src/components/OutbreakWarning';
 import PopupSmallScreens from 'src/components/PopupSmallScreens';
 import SideBar from 'src/components/SideBar';
 import TopBar from 'src/components/TopBar';
@@ -65,6 +66,7 @@ const App = () => {
                 isRegionalViewLoading) && <Loader />}
             <TopBar />
             <PopupSmallScreens />
+            <OutbreakWarning />
             <ErrorBoundary
                 FallbackComponent={ErrorFallback}
                 onReset={() => window.location.reload()}
