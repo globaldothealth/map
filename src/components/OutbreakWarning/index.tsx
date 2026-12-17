@@ -39,10 +39,9 @@ const outbreakWarnings: Partial<
     title: "Important data update",
     content: (
       <>
-        Due to operational resource constraints, curation of the Ebola BVD
-        linelist ended in December 2026 while the outbreak was ongoing. The map
-        reflects data through November 30, 2026, and does not represent the
-        current situation. Global.health continues to contribute to the{" "}
+        The Global.health map reflects data as of November 30, 2026.
+        Routine updates have ended, but the outbreak remains ongoing.
+        Global.health continues to contribute to the{" "}
         <a
           href="https://inrb-umie.github.io/BDBV2026-Epidemic_Dashboard/"
           target="_blank"
@@ -51,10 +50,9 @@ const outbreakWarnings: Partial<
         >
           DRC Ebola Bundibugyo Epidemic Intelligence Dashboard
         </a>
-        , a DRC-led international collaboration providing ongoing aggregated
-        case data, epidemiological trends, risk modelling, symptom and contact
-        tracing summaries, and genomic analyses. Please follow the dashboard for
-        current outbreak information.
+        , a DRC-led international collaboration. For the latest outbreak
+        information, please follow the dashboard and official sources such as
+        WHO.
       </>
     ),
   },
